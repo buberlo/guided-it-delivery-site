@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kubernetes &amp; Containerization for SMB — Guided IT Delivery</title>
+  <meta name="description" content="Containers without the chaos — and we’ll tell you if you don’t need Kubernetes at all. An honest, right-sized container adoption program for SMBs, with validation and acceptance.">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e3a8a'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="container inner">
+    <a class="brand" href="/" aria-label="Guided IT Delivery home"><span class="mark" aria-hidden="true"></span><span class="name">Guided IT Delivery<small>Architecture &amp; Delivery Assurance</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/#how-it-works">Method</a></li>
+      <li><a href="/services/">Blueprints</a></li>
+      <li><a href="/#proof">Proof</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a class="nav-cta" href="/#contact">Book a Discovery</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-header">
+    <div class="container">
+      <p class="breadcrumb"><a href="/">Home</a> › <a href="/services/">Blueprints</a> › Kubernetes for SMB</p>
+      <p class="pill draft" style="margin-bottom:14px;">Drafted · Flagship adoption program</p>
+      <h1>Kubernetes &amp; Containerization for SMB</h1>
+      <p class="lead">Containers without the chaos — and we’ll tell you if you don’t need Kubernetes at all.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="/#contact">Book a fixed-price Discovery</a>
+        <a class="btn secondary" href="https://github.com/buberlo/guided-it-delivery/tree/main/blueprints/kubernetes-for-smb">View blueprint in repo</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="notice gate">
+        <p><strong>We will tell you if you do NOT need Kubernetes.</strong>
+        This is the single most important promise in this package. Phase 0 contains an
+        explicit “Do you actually need Kubernetes?” decision gate. Many SMBs are better
+        served by Docker Compose on one or two VMs, or by a managed PaaS / container
+        service. When that is the right answer, we say so plainly and the engagement can
+        stop at the cheaper, simpler option. We never over-engineer.</p>
+      </div>
+
+      <h2>What this is</h2>
+      <p>
+        The container adoption program of Guided IT Delivery. It takes a small or
+        mid-sized business that runs traditional workloads (a handful of VMs, a few
+        line-of-business apps, maybe one monolithic web app, a small dev team) and gives
+        it the real benefits of containers — consistent deploys, higher density,
+        portability, easier scaling, modern CI/CD — without an enterprise platform team
+        and without an enterprise budget. You (or your local IT provider) execute; we
+        deliver the blueprint, validate the result, and sign off acceptance.
+      </p>
+
+      <h3>Relationship to the Kubernetes Landing Zone</h3>
+      <p>
+        This blueprint is the <strong>adoption and containerization journey</strong>. The
+        cluster-foundation work is a separate, deeper component delivered by the
+        <a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a> blueprint.
+        When this program decides Kubernetes is warranted, it includes and references the
+        landing zone for the cluster build, then layers the SMB-specific work on top:
+        suitability assessment, containerizing existing apps, image registry and CI basics,
+        deploying real workloads via Helm, Day-2 operations, and team enablement.
+        <strong>Landing zone = the platform; this blueprint = getting your apps onto
+        containers and (only if needed) onto that platform.</strong>
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>Who it’s for</h2>
+      <ul>
+        <li>An SMB running a monolithic web app or 2–5 line-of-business apps on VMs, where “every deploy breaks prod” and releases are slow, manual, and feared.</li>
+        <li>A small software or product company that wants consistent, repeatable deploys and modern CI/CD but has no dedicated DevOps/platform engineer.</li>
+        <li>An SMB consolidating sprawling VMs and wanting higher density and portability across on-prem and cloud.</li>
+        <li>A local IT provider whose client asked for “containers” or “Kubernetes” and who wants an honest right-sizing partner and a defensible acceptance certificate.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>The problem it solves</h2>
+      <p>
+        SMBs hear “containers” and “Kubernetes” everywhere and assume they need a cluster.
+        Most of the value they actually want — reproducible builds, consistent deploys, no
+        more “works on my machine,” easy rollback, and density — comes from
+        <strong>containerization and good delivery discipline</strong>, not necessarily from
+        Kubernetes. Jumping straight to a cluster they can’t operate creates a second, worse
+        problem: an over-engineered platform nobody on staff understands. The opposite
+        failure is just as common — bolting containers onto production with no registry, no
+        scanning, no backups, and no rollback, so the first incident becomes an outage.
+      </p>
+      <p>
+        We remove both failure modes: an honest suitability gate, then a reference
+        architecture, a step-by-step runbook with per-step validation and rollback, and
+        automated Phase 3 validation. You get delivery confidence and an acceptance
+        artifact; we never touch your workloads or guarantee business outcomes.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>What you receive (deliverables)</h2>
+      <div class="grid cols-2">
+        <div class="card"><h3>Phase 0 — Discovery</h3><p>Workload inventory, a documented <strong>suitability / right-sizing decision</strong> (containers-only vs. Docker Compose vs. managed PaaS vs. right-sized Kubernetes), distro/topology choice, Risk Assessment, Scope Definition, and an adoption Roadmap.</p></div>
+        <div class="card"><h3>Phase 1 — Architecture Blueprint</h3><p>Right-sizing decision (and the “not-Kubernetes” alternative if chosen), containerization strategy, registry, CI/build, networking/ingress/DNS/cert, storage, security baseline, plus Backup, Monitoring, and DR Concepts.</p></div>
+        <div class="card"><h3>Phase 2 — Guided Implementation</h3><p>Customer-executed runbook: containerize first app(s), stand up the right-sized cluster (referencing the landing-zone runbook), deploy via Helm, ingress+TLS, registry+CI, observability, Velero backup.</p></div>
+        <div class="card"><h3>Phase 3 — Validation</h3><p>Validation across the eight dimensions; cluster-level checks reuse the Kubernetes validation automation, driven by machine-readable acceptance criteria.</p></div>
+        <div class="card"><h3>Phase 4 — Acceptance</h3><p>Acceptance Report with the right-sizing decision actually taken, validation results, Remaining Risks, Recommendations, Improvement Roadmap, and Operational Documentation.</p></div>
+        <div class="card"><h3>Rollback &amp; beyond</h3><p>A rollback and recovery plan. Phase 5 Escalation (only if needed) and an optional Continuous Compliance / Annual Review subscription.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>How “done” is proven (acceptance)</h2>
+      <p>The applicable gates depend on the right-sizing decision. A Docker-Compose-on-VM outcome is validated against the container/registry/backup gates only; a Kubernetes outcome adds the cluster gates.</p>
+      <div class="grid cols-2">
+        <div class="card"><h3>Gate A — Right-sizing decision recorded</h3><p class="mb-0">The suitability decision is documented and the delivered architecture matches it — no scope drift into over-engineering.</p></div>
+        <div class="card"><h3>Gate B — Containerization</h3><p class="mb-0">Target app(s) build into images that run as non-root with resource requests/limits; stored in the agreed registry and pass a Trivy scan at the agreed severity threshold.</p></div>
+        <div class="card"><h3>Gate C — Cluster baseline (if K8s)</h3><p class="mb-0">Nodes <code>Ready</code>; namespaces per app/env; RBAC least-privilege; default StorageClass and dynamic PVC verified. Reuses the landing-zone gates.</p></div>
+        <div class="card"><h3>Gate D — Workload deployment</h3><p class="mb-0">App(s) deploy via Helm/Kustomize and reach <code>Ready</code>; rollout and rollback both succeed.</p></div>
+        <div class="card"><h3>Gate E — Ingress &amp; TLS</h3><p class="mb-0">Workloads reachable on agreed hostnames; valid, trusted TLS via cert-manager; renewal path validated.</p></div>
+        <div class="card"><h3>Gate F — Observability</h3><p class="mb-0">Metrics/dashboards/alerts present per the Monitoring Concept; basic app and platform alerts fire correctly.</p></div>
+        <div class="card"><h3>Gate G — Backup &amp; recovery</h3><p class="mb-0">Velero (or the documented alternative) backs up cluster/PV state and a test restore succeeds.</p></div>
+        <div class="card"><h3>Gate H — Security baseline</h3><p class="mb-0">Namespaces, NetworkPolicies (T3), secrets handling, non-root, and resource limits meet the agreed baseline.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>What’s out of scope (exclusions)</h2>
+      <ul>
+        <li>We do not build, operate, or administer your containers, registry, CI, or cluster. The customer executes all steps.</li>
+        <li><strong>Application refactoring beyond containerization</strong> (re-architecting a monolith into microservices, code changes for twelve-factor compliance, DB schema migration) is out of scope unless contracted separately. We containerize the app as it is and document constraints.</li>
+        <li>Custom CI/CD pipeline engineering beyond a basic build-and-push pipeline is out of scope at T1/T2; GitOps (Argo CD / Flux) is a T3 add-on.</li>
+        <li>The full cluster-foundation build is delivered via the <a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a> component; its own exclusions apply.</li>
+        <li>We do not guarantee uptime, performance SLAs, or business outcomes. No production access by default; no vendor lock-in.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Pricing</h2>
+      <p>
+        Modular per-phase pricing; price is set by complexity/risk, not customer size.
+        <strong>Typical tier is T2</strong> — a right-sized single cluster (k3s/RKE2 3-node
+        or a small managed cluster) plus containerizing a few apps, with ingress/TLS,
+        registry, monitoring, Velero backup, and a simple CI pipeline.
+      </p>
+      <ul>
+        <li><strong>T1 — “containers, maybe not full Kubernetes yet”:</strong> 1–2 apps containerized; either Docker Compose on a VM <em>or</em> a single small k3s/managed cluster; basic registry; manual or simple CI. Often the correct SMB answer.</li>
+        <li><strong>T3 — multi-environment / GitOps:</strong> staging + production, more apps, NetworkPolicies, GitOps (Argo CD / Flux), HA control plane, image-scanning gates.</li>
+      </ul>
+      <p>
+        Indicative SMB all-in totals (EUR, excl. VAT): <strong>T1 ~6,000–9,000; T2 ~10,000–14,000; T3 ~18,000–26,000</strong>.
+        When the cluster-foundation component is included, the landing-zone blocks are
+        priced per the <a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a>
+        and reconciled into one modular total.
+      </p>
+      <div class="notice"><p><strong>Indicative and pending business decision.</strong> You get a fixed price before any work beyond Discovery starts (Discovery is credited if you proceed). See the full <a href="https://github.com/buberlo/guided-it-delivery/blob/main/docs/business/pricing-model.md">pricing model</a>.</p></div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="container">
+      <h2>Adopt containers with evidence, not hope.</h2>
+      <p class="lead">Start with a fixed-price Phase 0 Discovery — including the honest “do you actually need Kubernetes?” gate.</p>
+      <p><a class="btn primary" href="/#contact">Book a fixed-price Discovery</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Guided IT Delivery</h4>
+        <p style="max-width:34ch;">Architecture &amp; Delivery Assurance. Enterprise-grade IT for small businesses — without enterprise-grade consulting costs.</p>
+        <p><a href="https://github.com/buberlo/guided-it-delivery">View the repository on GitHub →</a></p>
+      </div>
+      <div>
+        <h4>Blueprints</h4>
+        <ul>
+          <li><a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a></li>
+          <li><a href="/services/kubernetes-for-smb/">Kubernetes for SMB</a></li>
+          <li><a href="/services/active-directory-modernization/">AD Modernization</a></li>
+          <li><a href="/services/microsoft-365-migration/">Microsoft 365 Migration</a></li>
+          <li><a href="/services/vmware-migration/">VMware Migration</a></li>
+          <li><a href="/services/">Browse all →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Method</h4>
+        <ul>
+          <li><a href="/#how-it-works">How it works (Phase 0–5)</a></li>
+          <li><a href="/#proof">Proof</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a class="impressum-link" href="/legal/impressum/">Impressum</a></li>
+          <li><a href="/legal/privacy/">Privacy Policy</a></li>
+          <li><a href="/legal/terms/">Terms</a></li>
+          <li><a href="/legal/disclaimer/">Disclaimer</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Guided IT Delivery. Legal entity — pending. All blueprints and templates are published under the repository <a href="https://github.com/buberlo/guided-it-delivery/blob/main/LICENSE.md">LICENSE</a>.</span>
+      <span><a class="impressum-link" href="/legal/impressum/">Impressum</a> · Remote delivery: DE · EU · UK · US · worldwide</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

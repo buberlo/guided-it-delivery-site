@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ceph Storage Cluster — Guided IT Delivery</title>
+  <meta name="description" content="Durable storage with a proven failure-domain design — placement and recovery you can certify. A productized Ceph landing-zone blueprint for SMBs.">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e3a8a'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Primary">
+  <div class="container inner">
+    <a class="brand" href="/" aria-label="Guided IT Delivery home"><span class="mark" aria-hidden="true"></span><span class="name">Guided IT Delivery<small>Architecture &amp; Delivery Assurance</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/#how-it-works">Method</a></li>
+      <li><a href="/services/">Blueprints</a></li>
+      <li><a href="/#proof">Proof</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a class="nav-cta" href="/#contact">Book a Discovery</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-header">
+    <div class="container">
+      <p class="breadcrumb"><a href="/">Home</a> › <a href="/services/">Blueprints</a> › Ceph Cluster</p>
+      <p class="pill pilot" style="margin-bottom:14px;">Pilot · Storage</p>
+      <h1>Ceph Storage Cluster</h1>
+      <p class="lead">Durable storage with a proven failure-domain design — placement and recovery you can certify.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="/#contact">Discuss a pilot</a>
+        <a class="btn secondary" href="https://github.com/buberlo/guided-it-delivery/tree/main/blueprints/ceph-cluster">View blueprint in repo</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="notice"><p><strong>Pilot maturity.</strong> The package definition is in
+        place; the full artifact set (architecture, runbook, validation, rollback, YAMLs)
+        is completed as the blueprint is piloted. Register interest or discuss a pilot
+        engagement.</p></div>
+      <h2>What this is</h2>
+      <p>
+        A productized blueprint for delivering a resilient Ceph storage cluster landing
+        zone via customer guided implementation — with our architecture, validation, and
+        acceptance. For SMBs that need software-defined, scale-out storage (block, object,
+        and/or file) on commodity hardware — typically to back virtualization, Kubernetes,
+        backup targets, or S3-compatible object storage — without buying a proprietary SAN.
+      </p>
+      <h2>Who it’s for</h2>
+      <p>Small and medium-sized businesses (5–250 employees) and the IT providers serving them, who have Linux operational capability but lack confidence in Ceph cluster design, CRUSH/placement decisions, and failure-domain planning.</p>
+      <h2>The problem it solves</h2>
+      <p>Ceph is powerful but unforgiving: poor placement-group sizing, weak failure-domain design, or untested recovery turns “redundant storage” into a single correlated failure. This blueprint delivers a known-good Ceph landing-zone architecture and proves resilience and recoverability against defined criteria before the cluster holds production data.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>What you receive (Phase 0–5, plus Continuous Compliance)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Phase</th><th>What happens</th></tr></thead>
+          <tbody>
+            <tr><td><strong>0 — Discovery</strong></td><td>Workload and capacity requirements, resilience target, network plan, OSD/device-class inventory, RPO/RTO. Right-sizing decision.</td></tr>
+            <tr><td><strong>1 — Blueprint</strong></td><td>Target architecture: CRUSH map and failure-domain design, replication/EC strategy, pool design, network (public/cluster), capacity and durability assumptions, plus Backup/Monitoring/DR Concepts.</td></tr>
+            <tr><td><strong>2 — Implementation</strong></td><td>Customer-executed runbook: cluster bootstrap, OSD deployment, pool/CRUSH configuration, RGW/block/file services, tuning — with per-step validation and rollback.</td></tr>
+            <tr><td><strong>3 — Validation</strong></td><td>Read-only validation across the eight dimensions against the cluster.</td></tr>
+            <tr><td><strong>4 — Acceptance</strong></td><td>Acceptance Report with remaining risks, recommendations, and operational documentation.</td></tr>
+            <tr><td><strong>5 — Escalation</strong></td><td>Hourly, only when needed.</td></tr>
+            <tr><td><strong>Continuous Compliance</strong></td><td>Optional subscription: scheduled re-validation, drift detection, version updates.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>How “done” is proven (acceptance)</h2>
+      <p>CRUSH/failure-domain design validated; replication/EC strategy confirmed against the resilience target; capacity and durability assumptions proven; recovery (node/disk failure, PG degradation) tested against defined criteria before production data is placed.</p>
+      <h2>Access posture &amp; exclusions</h2>
+      <p>No production access by default; any access is contractually scoped and time-boxed. We do not operate the cluster or guarantee business outcomes; we validate against agreed acceptance criteria and state residual risk. No vendor lock-in.</p>
+      <h2>Pricing</h2>
+      <p>Modular per-phase fixed pricing; tier by complexity/risk, not customer size. Indicative SMB all-in bands: T1 ~EUR 6,000–9,000 · T2 ~10,000–14,000 · T3 ~18,000–26,000 (EUR, excl. VAT). <em>Indicative and pending business decision.</em></p>
+      <div class="notice blue"><p>See the full <a href="https://github.com/buberlo/guided-it-delivery/blob/main/docs/business/pricing-model.md">pricing model</a> and the <a href="/#pricing">pricing summary</a>.</p></div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="container">
+      <h2>Storage durability is a design decision.</h2>
+      <p class="lead">Register interest or discuss a pilot — we’ll size the resilience target and failure-domain design with you.</p>
+      <p><a class="btn primary" href="/#contact">Discuss a pilot</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h4>Guided IT Delivery</h4><p style="max-width:34ch;">Architecture &amp; Delivery Assurance. Enterprise-grade IT for small businesses — without enterprise-grade consulting costs.</p><p><a href="https://github.com/buberlo/guided-it-delivery">View the repository on GitHub →</a></p></div>
+      <div><h4>Blueprints</h4><ul><li><a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a></li><li><a href="/services/kubernetes-for-smb/">Kubernetes for SMB</a></li><li><a href="/services/active-directory-modernization/">AD Modernization</a></li><li><a href="/services/microsoft-365-migration/">Microsoft 365 Migration</a></li><li><a href="/services/vmware-migration/">VMware Migration</a></li><li><a href="/services/">Browse all →</a></li></ul></div>
+      <div><h4>Method</h4><ul><li><a href="/#how-it-works">How it works (Phase 0–5)</a></li><li><a href="/#proof">Proof</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/blog/">Blog</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a class="impressum-link" href="/legal/impressum/">Impressum</a></li><li><a href="/legal/privacy/">Privacy Policy</a></li><li><a href="/legal/terms/">Terms</a></li><li><a href="/legal/disclaimer/">Disclaimer</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2026 Guided IT Delivery. Legal entity — pending. All blueprints and templates are published under the repository <a href="https://github.com/buberlo/guided-it-delivery/blob/main/LICENSE.md">LICENSE</a>.</span><span><a class="impressum-link" href="/legal/impressum/">Impressum</a> · Remote delivery: DE · EU · UK · US · worldwide</span></div>
+  </div>
+</footer>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

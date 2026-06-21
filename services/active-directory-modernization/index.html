@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Active Directory Modernization — Guided IT Delivery</title>
+  <meta name="description" content="Fifteen years of AD drift, cleaned up to a documented, hardened baseline — without a forklift rebuild and without ever breaking logins. Right-sized, validated, accepted.">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e3a8a'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="container inner">
+    <a class="brand" href="/" aria-label="Guided IT Delivery home"><span class="mark" aria-hidden="true"></span><span class="name">Guided IT Delivery<small>Architecture &amp; Delivery Assurance</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/#how-it-works">Method</a></li>
+      <li><a href="/services/">Blueprints</a></li>
+      <li><a href="/#proof">Proof</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a class="nav-cta" href="/#contact">Book a Discovery</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-header">
+    <div class="container">
+      <p class="breadcrumb"><a href="/">Home</a> › <a href="/services/">Blueprints</a> › Active Directory Modernization</p>
+      <p class="pill draft" style="margin-bottom:14px;">Drafted · Identity</p>
+      <h1>Active Directory Modernization / Cleanup</h1>
+      <p class="lead">Fifteen years of AD drift, cleaned up to a documented, hardened baseline — without a forklift rebuild and without ever breaking logins.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="/#contact">Book a fixed-price Discovery</a>
+        <a class="btn secondary" href="https://github.com/buberlo/guided-it-delivery/tree/main/blueprints/active-directory-modernization">View blueprint in repo</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="notice gate">
+        <p><strong>We will tell you how far you actually need to go — and where to stop.</strong>
+        AD that works today but is fragile invites a clean-sheet redesign; for most SMBs
+        the correct answer is a disciplined, incremental <em>cleanup + GPO consolidation +
+        security baseline</em> (T1) that stops well short of an enterprise tiering model.
+        Phase 0 contains an explicit right-sizing decision gate. We never over-engineer.</p>
+      </div>
+      <div class="notice">
+        <p><strong>We never break authentication.</strong> Every change is staged,
+        individually reversible, and gated by a <em>tested AD restore path taken before
+        any change</em>. We do cleanup before restructure — you do not redesign around
+        garbage — and we modernize in small steps with validation between them, never a
+        flag-day reorganization of a 15-year-old domain. Authentication availability
+        outranks every modernization goal.</p>
+      </div>
+
+      <h2>What this is</h2>
+      <p>
+        The Active Directory modernization program of Guided IT Delivery. It takes a
+        small or mid-sized business whose on-premises Active Directory “grew for 15 years”
+        — stale users and computers, a flat OU structure, GPO sprawl, no admin tiering,
+        old domain/forest functional levels, a weak security posture, and little or no
+        documentation — and brings it to a clean, documented, hardened, right-sized
+        baseline without a forklift rebuild and without ever breaking authentication. It
+        is frequently the <strong>pre-step to a Microsoft 365 / Entra hybrid</strong> project.
+      </p>
+      <p>
+        We do not run your domain for you. You (or your local IT provider) execute the
+        changes; our access to production AD is minimal and read-only (AD queries,
+        <code>dcdiag</code>/<code>repadmin</code> output review). The local IT provider is
+        a partner, not a competitor.
+      </p>
+
+      <h3>References two adjacent packages</h3>
+      <ul>
+        <li>The <strong>deep security baseline</strong> (Kerberos/delegation policy, full CIS/Microsoft baseline mapping, advanced tiering and PAM) lives in <a href="/services/windows-domain-hardening/">Windows Domain Hardening</a>. This package stands up an SMB-right-sized baseline (LAPS, disable NTLMv1/SMBv1/legacy, fine-grained password policy, Protected Users) and points there for depth.</li>
+        <li>The <strong>backup product and restore design</strong> lives in <a href="/services/backup-veeam/">Veeam Backup</a>. This package mandates an AD backup with a tested restore path <em>before any change</em> and reuses that package for the mechanics.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>Who it’s for</h2>
+      <ul>
+        <li>An SMB where AD “just grew”: hundreds of stale users and computers, a flat single-OU structure, dozens of overlapping or legacy GPOs, daily-use accounts in Domain Admins, and no documentation.</li>
+        <li>A medical, legal, or tax practice facing an audit or a cyber-insurance questionnaire that asks about admin tiering, NTLMv1/SMBv1, and password policy — and currently failing it.</li>
+        <li>A business preparing for Microsoft 365 / Entra hybrid that needs the on-prem directory cleaned and hardened before sync, so it does not replicate 15 years of garbage into the cloud.</li>
+        <li>A business on aging domain controllers (e.g. Windows Server 2016) at old functional levels, needing a safe path to 2022/2025 without an authentication outage.</li>
+        <li>A local IT provider whose client asked for an “AD cleanup” or “security hardening” and who wants an honest right-sizing partner, a runbook to execute, and a defensible acceptance certificate.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>The problem it solves</h2>
+      <p>
+        A domain that “grew for 15 years” works today but is a security and reliability
+        liability: stale objects widen the attack surface and confuse every audit, GPO
+        sprawl makes behavior unpredictable, a flat admin model means a single compromised
+        account is game over, old functional levels block modern features, and the absence
+        of documentation means nobody can change it safely or recover it.
+      </p>
+      <p>
+        The two failure modes we see are (1) <strong>paralysis</strong> — fear of breaking
+        authentication freezes all modernization, so the drift compounds; and (2)
+        <strong>over-correction</strong> — a clean-sheet redesign or an enterprise tiering
+        model an SMB cannot operate, often bolted on during a rushed M365 migration that
+        syncs the mess into the cloud. We remove both.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>What you receive (deliverables)</h2>
+      <div class="grid cols-2">
+        <div class="card"><h3>Phase 0 — Discovery</h3><p>AD assessment &amp; audit: stale/orphaned object inventory, GPO sprawl analysis, OU/delegation review, DNS/sites/replication health, functional-level and DC version check, security-posture gaps; the right-sizing decision gate; Risk Assessment and modernization roadmap.</p></div>
+        <div class="card"><h3>Phase 1 — Architecture Blueprint</h3><p>Recorded right-sizing decision, object-cleanup plan, OU restructure + delegation model, GPO consolidation + baseline, SMB tiering-lite, privileged-access cleanup, DNS/sites/replication design, functional-level upgrade plan, DC modernization plan, security baseline, optional Entra hybrid prep, plus Backup/Monitoring/DR Concepts.</p></div>
+        <div class="card"><h3>Phase 2 — Guided Implementation</h3><p>Customer-executed runbook: back up AD first, remove stale/orphaned objects, consolidate GPOs, restructure OUs + delegate, apply tiering-lite and the security baseline, modernize DCs and raise functional levels, optional Entra Connect — each step with validation and rollback.</p></div>
+        <div class="card"><h3>Phase 3 — Validation</h3><p>Read-only validation across the eight dimensions; AD checks re-runnable via PowerShell (<code>ActiveDirectory</code>/<code>GroupPolicy</code>, <code>dcdiag</code>/<code>repadmin</code>), driven by machine-readable acceptance criteria.</p></div>
+        <div class="card"><h3>Phase 4 — Acceptance</h3><p>Acceptance Report with the right-sizing decision actually taken, validation results, Remaining Risks, Recommendations, Improvement Roadmap, and Operational Documentation.</p></div>
+        <div class="card"><h3>Rollback &amp; beyond</h3><p>Rollback anchored on the tested AD restore path and the AD Recycle Bin. Phase 5 Escalation (only if needed) and optional Continuous Compliance / Annual Review.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>How “done” is proven (acceptance)</h2>
+      <p>Applicable gates depend on the right-sizing decision. A cleanup-only T1 outcome is validated against the cleanup, GPO, security-baseline, replication, and documentation gates; the restructure/tiering, DC-modernization, functional-level, and Entra gates apply only when those were in scope.</p>
+      <div class="grid cols-2">
+        <div class="card"><h3>Gate A — Right-sizing decision recorded</h3><p class="mb-0">Documented decision; delivered change matches it — no scope drift into over-engineering.</p></div>
+        <div class="card"><h3>Gate B — Pre-change safety proven</h3><p class="mb-0">AD backup with a successful test restore evidenced; AD Recycle Bin enabled, dated before any change.</p></div>
+        <div class="card"><h3>Gate C — Object cleanup</h3><p class="mb-0">Stale/orphaned users and computers disabled/removed per disposition policy; counts match the plan; no in-use object removed.</p></div>
+        <div class="card"><h3>Gate D — GPO consolidation</h3><p class="mb-0">Duplicate/legacy GPOs retired; baseline GPO set applied and linked correctly; RSoP shows intended policy with no orphaned links.</p></div>
+        <div class="card"><h3>Gate E — OU &amp; delegation (if in scope)</h3><p class="mb-0">Target OU model and delegation in place; daily-use accounts removed from privileged groups; least-privilege verified.</p></div>
+        <div class="card"><h3>Gate F — Tiering &amp; privileged access (if in scope)</h3><p class="mb-0">SMB tiering-lite logon restrictions enforced; Protected Users membership verified without breaking delegation.</p></div>
+        <div class="card"><h3>Gate G — Security baseline</h3><p class="mb-0">LAPS deployed; NTLMv1/SMBv1/legacy disabled (or documented as a residual with owner); fine-grained password policy applied.</p></div>
+        <div class="card"><h3>Gate H — DNS / sites / replication &amp; functional level</h3><p class="mb-0"><code>dcdiag</code> and <code>repadmin /replsummary</code> clean; FSMO roles where expected; functional level at target (if in scope); DC modernization complete with no orphaned/old DC; <strong>authentication verified working throughout</strong>; documentation handed over.</p></div>
+      </div>
+      <p class="mt-2">A <code>critical</code> failure — above all, any authentication or replication break — blocks acceptance.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>What’s out of scope (exclusions)</h2>
+      <ul>
+        <li>We do not administer, operate, or make changes to your Active Directory. The customer executes all steps; our production access is minimal and read-only.</li>
+        <li><strong>Deep / enterprise hardening</strong> (full Kerberos/delegation policy, PAWs, JIT/PAM, red forest) is delivered by <a href="/services/windows-domain-hardening/">Windows Domain Hardening</a>. This package delivers an SMB-right-sized baseline only.</li>
+        <li>Multi-forest / multi-domain consolidation and large-scale inter-forest migrations are out of scope unless contracted separately.</li>
+        <li>The full M365 / Entra ID tenant migration is a separate package (<a href="/services/microsoft-365-migration/">Microsoft 365 Migration</a>); here we deliver Entra Connect <strong>hybrid prep</strong> only.</li>
+        <li>We do not remediate or rewrite legacy applications that depend on insecure protocols; we identify the dependency and document the constraint.</li>
+        <li>We do not guarantee zero downtime, uptime SLAs, performance, or business outcomes. No production write access by default; no vendor lock-in.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Pricing</h2>
+      <p>Modular per-phase pricing; price is set by complexity/risk, not customer size. <strong>Typical tier is T2</strong> — cleanup + GPO consolidation + a security baseline, plus an OU/delegation restructure, SMB tiering-lite, and DC modernization (e.g. Server 2016 → 2022/2025) on a single domain.</p>
+      <ul>
+        <li><strong>T1 — cleanup + GPO consolidation + baseline:</strong> stale/orphaned object cleanup, duplicate/legacy GPO retirement, and the SMB security baseline on a single domain with ≤2 DCs, no OU restructure. Often the correct SMB answer.</li>
+        <li><strong>T3 — full modernization + hybrid:</strong> T2 plus a functional-level upgrade, Entra Connect hybrid prep, and advanced tiering/PAM (the latter via Windows Domain Hardening).</li>
+      </ul>
+      <p>Indicative SMB all-in totals (EUR, excl. VAT): <strong>T1 ~6,000–9,000; T2 ~10,000–14,000; T3 ~18,000–26,000</strong>.</p>
+      <div class="notice"><p><strong>Indicative and pending business decision.</strong> You get a fixed price before any work beyond Discovery starts (Discovery is credited if you proceed). See the full <a href="https://github.com/buberlo/guided-it-delivery/blob/main/docs/business/pricing-model.md">pricing model</a>.</p></div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="container">
+      <h2>Modernize your directory with evidence, not hope.</h2>
+      <p class="lead">Start with a fixed-price Phase 0 Discovery — including an honest right-sizing assessment of how far you actually need to go.</p>
+      <p><a class="btn primary" href="/#contact">Book a fixed-price Discovery</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Guided IT Delivery</h4>
+        <p style="max-width:34ch;">Architecture &amp; Delivery Assurance. Enterprise-grade IT for small businesses — without enterprise-grade consulting costs.</p>
+        <p><a href="https://github.com/buberlo/guided-it-delivery">View the repository on GitHub →</a></p>
+      </div>
+      <div>
+        <h4>Blueprints</h4>
+        <ul>
+          <li><a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a></li>
+          <li><a href="/services/kubernetes-for-smb/">Kubernetes for SMB</a></li>
+          <li><a href="/services/active-directory-modernization/">AD Modernization</a></li>
+          <li><a href="/services/microsoft-365-migration/">Microsoft 365 Migration</a></li>
+          <li><a href="/services/vmware-migration/">VMware Migration</a></li>
+          <li><a href="/services/">Browse all →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Method</h4>
+        <ul>
+          <li><a href="/#how-it-works">How it works (Phase 0–5)</a></li>
+          <li><a href="/#proof">Proof</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a class="impressum-link" href="/legal/impressum/">Impressum</a></li>
+          <li><a href="/legal/privacy/">Privacy Policy</a></li>
+          <li><a href="/legal/terms/">Terms</a></li>
+          <li><a href="/legal/disclaimer/">Disclaimer</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Guided IT Delivery. Legal entity — pending. All blueprints and templates are published under the repository <a href="https://github.com/buberlo/guided-it-delivery/blob/main/LICENSE.md">LICENSE</a>.</span>
+      <span><a class="impressum-link" href="/legal/impressum/">Impressum</a> · Remote delivery: DE · EU · UK · US · worldwide</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

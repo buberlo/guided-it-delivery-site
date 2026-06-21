@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Microsoft 365 Migration for SMB — Guided IT Delivery</title>
+  <meta name="description" content="Microsoft 365, done right — cutover when you can, hybrid only when you must, and yes, you still need a backup. Right-sized, validated, accepted migration for SMBs.">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e3a8a'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="container inner">
+    <a class="brand" href="/" aria-label="Guided IT Delivery home"><span class="mark" aria-hidden="true"></span><span class="name">Guided IT Delivery<small>Architecture &amp; Delivery Assurance</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/#how-it-works">Method</a></li>
+      <li><a href="/services/">Blueprints</a></li>
+      <li><a href="/#proof">Proof</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a class="nav-cta" href="/#contact">Book a Discovery</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-header">
+    <div class="container">
+      <p class="breadcrumb"><a href="/">Home</a> › <a href="/services/">Blueprints</a> › Microsoft 365 Migration</p>
+      <p class="pill draft" style="margin-bottom:14px;">Drafted · Cloud / collaboration</p>
+      <h1>Microsoft 365 Migration for SMB</h1>
+      <p class="lead">Microsoft 365, done right — cutover when you can, hybrid only when you must, and yes, you still need a backup.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="/#contact">Book a fixed-price Discovery</a>
+        <a class="btn secondary" href="https://github.com/buberlo/guided-it-delivery/tree/main/blueprints/microsoft-365-migration">View blueprint in repo</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="notice gate">
+        <p><strong>We right-size the migration, and we tell you what you do NOT need.</strong>
+        First, <em>cutover vs. hybrid</em>: most SMBs under ~150 mailboxes should do a clean
+        cutover (or minimal-hybrid) migration, not a full Exchange hybrid — hybrid is real
+        complexity and cost. Second, <em>license right-sizing</em>: we map users to the
+        cheapest license that meets their actual need (Business Basic vs. Standard vs.
+        Premium), instead of over-licensing the whole company.</p>
+      </div>
+      <div class="notice">
+        <p><strong>Microsoft 365 has no real native backup.</strong> Retention and the
+        recycle bin are not backup. You still need a third-party backup — see
+        <a href="/services/backup-veeam/">Veeam Backup</a>. We also refuse to migrate junk:
+        we clean first, so you pay to move data worth keeping, not fifteen years of cruft.</p>
+      </div>
+
+      <h2>What this is</h2>
+      <p>
+        The Microsoft 365 migration program of Guided IT Delivery. It takes a small or
+        mid-sized business that runs on-prem Exchange, ageing file shares, and consumer or
+        mismanaged email today, and moves it to a <strong>properly architected</strong>
+        Microsoft 365 tenant: Exchange Online mail, SharePoint Online + OneDrive files,
+        Teams, a clean Entra ID identity model, right-sized licensing, a real security
+        baseline, correct DNS, and — critically — a third-party backup. You (or your local
+        IT provider) execute the migration; we deliver the blueprint, validate read-only,
+        and sign off acceptance.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>Who it’s for</h2>
+      <p>Small and medium-sized businesses (typically 5–250 employees, the migration core being <strong>5–250 mailboxes</strong>) and the local IT providers who serve them.</p>
+      <ul>
+        <li>An SMB on an ageing on-prem Exchange server (or a small hosted Exchange) that wants out of patching, backups, and certificate renewals for mail.</li>
+        <li>A business running file shares on a NAS or Windows file server that wants SharePoint/OneDrive and Teams, with a real information architecture instead of a dumping ground.</li>
+        <li>A company on consumer-grade or mismanaged email that needs proper identity, MFA, and a security baseline.</li>
+        <li>A local IT provider whose client asked to “go to Microsoft 365” and who wants an honest right-sizing partner and a defensible acceptance certificate.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>The problem it solves</h2>
+      <p>
+        “Just move us to Microsoft 365” sounds simple and is not. Done badly it produces a
+        tenant with broken mail flow at cutover, no SPF/DKIM/DMARC so mail lands in spam or
+        gets spoofed, MFA never enforced, every user over-licensed, files dumped into one
+        OneDrive with no structure, identity half-synced and half-cloud, and — the silent
+        killer — the belief that “Microsoft backs it up” when Microsoft does not. The
+        opposite failure is paying for a full Exchange hybrid project the business never
+        needed.
+      </p>
+      <p>
+        We remove both: an honest Phase 0 (cutover vs. hybrid, license right-sizing,
+        don’t-migrate-junk), a reference tenant architecture, a step-by-step runbook the
+        customer executes, and automated Phase 3 validation — including that a
+        <strong>third-party backup actually exists and a test restore works</strong>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>What you receive (deliverables)</h2>
+      <div class="grid cols-2">
+        <div class="card"><h3>Phase 0 — Discovery</h3><p>Source inventory (Exchange version/mailbox count/sizes, file shares, current identity, DNS ownership, existing licensing), the cutover-vs-hybrid decision gate, the license right-sizing analysis, a data clean-up scope (“don’t migrate junk”), Risk Assessment, Scope Definition, and a migration Roadmap.</p></div>
+        <div class="card"><h3>Phase 1 — Architecture Blueprint</h3><p>Target tenant architecture: identity model (cloud-only or Entra Connect hybrid sync), Exchange Online migration approach, SharePoint/OneDrive information architecture, Teams design, security baseline (MFA + Conditional Access; Security Defaults vs custom CA; Defender for Office 365 P1 where licensed; DLP basics; retention; unified audit log), DNS design (MX, SPF, DKIM, DMARC, autodiscover), license plan, plus the third-party Backup Concept and a DR Concept.</p></div>
+        <div class="card"><h3>Phase 2 — Guided Implementation</h3><p>Customer-executed runbook using Exchange Online PowerShell, Microsoft Graph PowerShell, the M365 admin centers, and Migration Manager / SharePoint Migration Tool: tenant prep, identity, mail migration (cutover / minimal-hybrid / staged), file migration, Teams, security baseline, DNS cutover, backup onboarding — each step with validation and rollback.</p></div>
+        <div class="card"><h3>Phase 3 — Validation</h3><p>Validation across the eight canonical dimensions; tenant-level checks reuse the M365 validation automation. All checks are <strong>read-only/reporting</strong>.</p></div>
+        <div class="card"><h3>Phase 4 — Acceptance</h3><p>Acceptance Report with the approach/right-sizing decision actually taken, validation results, Remaining Risks, Recommendations, Improvement Roadmap, and Operational Documentation.</p></div>
+        <div class="card"><h3>Beyond</h3><p>Phase 5 Escalation (only if needed) and an optional Continuous Compliance / Annual Review subscription (security baseline, licensing/DNS/DMARC drift detection).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>How “done” is proven (acceptance)</h2>
+      <div class="grid cols-2">
+        <div class="card"><h3>Gate A — Approach &amp; right-sizing recorded</h3><p class="mb-0">Cutover-vs-hybrid and license right-sizing documented; delivered tenant matches them — no over-licensing, no unneeded hybrid.</p></div>
+        <div class="card"><h3>Gate B — Identity</h3><p class="mb-0">Chosen identity model in place — cloud-only accounts provisioned, <em>or</em> Entra Connect sync healthy with no blocking sync errors; per-user licensing assigned per the plan.</p></div>
+        <div class="card"><h3>Gate C — Mail migration &amp; mail flow</h3><p class="mb-0">Mailboxes migrated with item counts reconciled within tolerance; inbound/outbound mail flow works; MX points to Exchange Online; autodiscover resolves.</p></div>
+        <div class="card"><h3>Gate D — Mail authentication (DNS)</h3><p class="mb-0">SPF, DKIM (signing enabled), and DMARC published and valid for every sending domain; no open relay or spoofing gaps.</p></div>
+        <div class="card"><h3>Gate E — File &amp; collaboration</h3><p class="mb-0">SharePoint/OneDrive content migrated per the information architecture with permissions intact and counts reconciled; Teams provisioned per the design.</p></div>
+        <div class="card"><h3>Gate F — Security baseline</h3><p class="mb-0">MFA enforced for all users; legacy auth blocked; unified audit log on; DLP/retention/Defender for Office 365 P1 configured per the agreed baseline and licensing.</p></div>
+        <div class="card"><h3>Gate G — Backup &amp; recovery</h3><p class="mb-0">A <strong>third-party M365 backup</strong> protects Exchange Online, SharePoint, OneDrive, and Teams, runs on schedule, and a <strong>test restore succeeds</strong> — proving M365’s lack of native backup is covered.</p></div>
+        <div class="card"><h3>Gate H — Documentation</h3><p class="mb-0">As-built configuration, the approach taken, DNS records, the security baseline, and the operational handover are current and delivered.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>What’s out of scope (exclusions)</h2>
+      <ul>
+        <li>We do not administer, operate, or run your tenant, mailboxes, or backups. The customer executes all steps and owns Day-2 operation.</li>
+        <li>We keep <strong>minimal/read-only access by default</strong>; any access beyond read-only/reporting is separately and contractually scoped.</li>
+        <li><strong>End-user support, training delivery, and change management</strong> beyond a documented baseline are out of scope (we provide operational documentation, not a helpdesk).</li>
+        <li><strong>Teams Voice / Phone System / Calling Plans</strong> is a T3 add-on and only when contracted; basic Teams (chat, meetings, channels) is in scope at T2+.</li>
+        <li>We do not provide the Microsoft licenses, the third-party backup license, hardware, or cloud spend.</li>
+        <li>We do not guarantee zero mail-flow disruption, deliverability, uptime, performance SLAs, or business outcomes.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Pricing</h2>
+      <p>Modular per-phase pricing; price is set by complexity/risk, not customer size. <strong>Typical tier is T2</strong> — hybrid identity (Entra Connect) <em>or</em> a real SharePoint information architecture plus Teams, 25–100 users, with mail migration, the full security baseline, DNS, and third-party backup.</p>
+      <ul>
+        <li><strong>T1 — cloud-only, single domain, &lt;25 users, email + OneDrive:</strong> a clean cutover, cloud-only identity, basic security baseline (often Security Defaults), SPF/DKIM/DMARC, and backup. The right answer for many small businesses.</li>
+        <li><strong>T3 — multi-domain, hybrid Exchange coexistence, Teams Voice, 100–250:</strong> staged/hybrid mail migration, custom Conditional Access, multiple domains, Teams Phone, and a phased cutover.</li>
+      </ul>
+      <p>Indicative SMB all-in totals (EUR, excl. VAT): <strong>T1 ~6,000–9,000; T2 ~10,000–14,000; T3 ~18,000–26,000</strong>. The mandatory third-party backup and Microsoft licenses are the customer’s procurement, not our fee.</p>
+      <div class="notice"><p><strong>Indicative and pending business decision.</strong> You get a fixed price before any work beyond Discovery starts (Discovery is credited if you proceed). See the full <a href="https://github.com/buberlo/guided-it-delivery/blob/main/docs/business/pricing-model.md">pricing model</a>.</p></div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="container">
+      <h2>Migrate with evidence, not hope.</h2>
+      <p class="lead">Start with a fixed-price Phase 0 Discovery — including the honest cutover-vs-hybrid decision and license right-sizing.</p>
+      <p><a class="btn primary" href="/#contact">Book a fixed-price Discovery</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Guided IT Delivery</h4>
+        <p style="max-width:34ch;">Architecture &amp; Delivery Assurance. Enterprise-grade IT for small businesses — without enterprise-grade consulting costs.</p>
+        <p><a href="https://github.com/buberlo/guided-it-delivery">View the repository on GitHub →</a></p>
+      </div>
+      <div>
+        <h4>Blueprints</h4>
+        <ul>
+          <li><a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a></li>
+          <li><a href="/services/kubernetes-for-smb/">Kubernetes for SMB</a></li>
+          <li><a href="/services/active-directory-modernization/">AD Modernization</a></li>
+          <li><a href="/services/microsoft-365-migration/">Microsoft 365 Migration</a></li>
+          <li><a href="/services/vmware-migration/">VMware Migration</a></li>
+          <li><a href="/services/">Browse all →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Method</h4>
+        <ul>
+          <li><a href="/#how-it-works">How it works (Phase 0–5)</a></li>
+          <li><a href="/#proof">Proof</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a class="impressum-link" href="/legal/impressum/">Impressum</a></li>
+          <li><a href="/legal/privacy/">Privacy Policy</a></li>
+          <li><a href="/legal/terms/">Terms</a></li>
+          <li><a href="/legal/disclaimer/">Disclaimer</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Guided IT Delivery. Legal entity — pending. All blueprints and templates are published under the repository <a href="https://github.com/buberlo/guided-it-delivery/blob/main/LICENSE.md">LICENSE</a>.</span>
+      <span><a class="impressum-link" href="/legal/impressum/">Impressum</a> · Remote delivery: DE · EU · UK · US · worldwide</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

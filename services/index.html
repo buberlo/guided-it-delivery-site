@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blueprint Library — Guided IT Delivery</title>
+  <meta name="description" content="Productized delivery blueprints for common SMB infrastructure projects. Each is a versioned package: architecture, runbook, validation, and acceptance — at a fixed price.">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e3a8a'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="container inner">
+    <a class="brand" href="/" aria-label="Guided IT Delivery home"><span class="mark" aria-hidden="true"></span><span class="name">Guided IT Delivery<small>Architecture &amp; Delivery Assurance</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/#how-it-works">Method</a></li>
+      <li><a href="/services/">Blueprints</a></li>
+      <li><a href="/#proof">Proof</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a class="nav-cta" href="/#contact">Book a Discovery</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-header">
+    <div class="container">
+      <p class="breadcrumb"><a href="/">Home</a> › Blueprints</p>
+      <p class="pill available" style="margin-bottom:14px;">The productized core</p>
+      <h1>Blueprint Library</h1>
+      <p class="lead">
+        Each blueprint is a standardized, reusable delivery package that lets a small or
+        medium-sized business (or its local IT provider) implement a specific
+        infrastructure capability correctly — while we provide the architecture,
+        runbooks, validation framework, QA gates, and acceptance certification.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">What a blueprint is</p>
+      <h2>Not a tutorial. Not a managed service. A contract-grade delivery artifact set.</h2>
+      <p>
+        A blueprint encodes a known-good target architecture and its assumptions; tells
+        the customer exactly what to do (runbook) and what <em>not</em> to assume
+        (exclusions); defines machine-checkable acceptance criteria so “done” is
+        objective, not subjective; and draws clear liability boundaries — the customer
+        owns operational execution and its results.
+      </p>
+      <div class="notice blue">
+        <p><strong>The promise.</strong> Enterprise-level IT architecture without
+        enterprise-level consulting costs. A blueprint lets a 5–250-person company buy
+        expertise rather than billable engineering hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <p class="eyebrow">Standard folder structure</p>
+      <h2>Consistency is a feature.</h2>
+      <p>Every blueprint folder follows the same layout, which makes blueprints predictable to deliver, auditable, and credible.</p>
+      <pre style="background:#0f172a;color:#e2e8f0;padding:20px;border-radius:12px;overflow:auto;font-size:.9rem;"><code>blueprints/&lt;blueprint-name&gt;/
+  README.md                 # productized service package (FULL PACKAGE SCHEMA)
+  architecture.md           # target architecture, decisions, assumptions, diagrams
+  runbook.md                # step-by-step guided-implementation instructions (customer executes)
+  validation/               # validation scripts/checks (Python, Ansible, shell)
+    README.md               # how to run the validation suite locally
+  rollback.md               # how to safely revert or recover from a failed execution
+  customer-inputs.yaml      # structured intake: the variables the customer must supply
+  acceptance-criteria.yaml  # machine-checkable pass/fail criteria for certification</code></pre>
+      <p class="muted">
+        <code>customer-inputs.yaml</code> and <code>acceptance-criteria.yaml</code> are
+        the two structured contracts that make a blueprint executable and certifiable
+        without us touching production.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Available blueprints</p>
+      <h2>Foldered and advancing toward productized.</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Blueprint</th><th>Domain</th><th>Maturity</th><th>Priority</th><th>Link</th></tr></thead>
+          <tbody>
+            <tr><td>Kubernetes Landing Zone</td><td>Platform / containers</td><td><span class="pill available">Available</span></td><td>P1</td><td><a href="/services/kubernetes-landing-zone/">Service page →</a></td></tr>
+            <tr><td>Kubernetes &amp; Containerization for SMB</td><td>Platform / containers / adoption</td><td><span class="pill draft">Drafted</span></td><td>P1 (flagship)</td><td><a href="/services/kubernetes-for-smb/">Service page →</a></td></tr>
+            <tr><td>Ceph Storage Cluster</td><td>Storage</td><td><span class="pill pilot">Pilot</span></td><td>P2</td><td><a href="/services/ceph-cluster/">Service page →</a></td></tr>
+            <tr><td>VMware Deployment / Migration / Exit</td><td>Virtualization</td><td><span class="pill pilot">Pilot</span></td><td>P1</td><td><a href="/services/vmware-migration/">Service page →</a></td></tr>
+            <tr><td>Active Directory Modernization / Cleanup</td><td>Identity</td><td><span class="pill draft">Drafted</span></td><td>P1</td><td><a href="/services/active-directory-modernization/">Service page →</a></td></tr>
+            <tr><td>Windows Domain Hardening</td><td>Identity / security</td><td><span class="pill pilot">Pilot</span></td><td>P1</td><td><a href="/services/windows-domain-hardening/">Service page →</a></td></tr>
+            <tr><td>Microsoft 365 Migration</td><td>Cloud / collaboration</td><td><span class="pill draft">Drafted</span></td><td>P1</td><td><a href="/services/microsoft-365-migration/">Service page →</a></td></tr>
+            <tr><td>Backup &amp; Recovery Assurance (Veeam)</td><td>Backup / DR</td><td><span class="pill draft">Drafted</span></td><td>P1</td><td><a href="/services/backup-veeam/">Service page →</a></td></tr>
+            <tr><td>Checkmk Monitoring Rollout</td><td>Monitoring</td><td><span class="pill pilot">Pilot</span></td><td>P2</td><td><a href="/services/monitoring-checkmk/">Service page →</a></td></tr>
+            <tr><td>AI Infrastructure for Local Business</td><td>AI / GPU compute</td><td><span class="pill pilot">Pilot</span></td><td>P3</td><td><a href="/services/ai-infrastructure/">Service page →</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="notice blue mt-2">
+        <p><strong>Two Kubernetes blueprints, by design.</strong>
+        <a href="/services/kubernetes-for-smb/">Kubernetes for SMB</a> is the
+        customer-facing adoption &amp; containerization program (assessment, an honest
+        “do you actually need Kubernetes?” gate, app containerization, right-sized
+        cluster, first workloads, Day-2). The <a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a>
+        is the cluster-foundation component it builds on. Sell the adoption program;
+        reuse the landing zone inside it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <p class="eyebrow">Lifecycle</p>
+      <h2>Four maturity states. Only “productized” is sold as available.</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>State</th><th>Meaning</th><th>Exit criteria to next state</th></tr></thead>
+          <tbody>
+            <tr><td><span class="pill draft">planned</span></td><td>Scope and package schema drafted; no full artifact set yet.</td><td>README complete with all schema sections.</td></tr>
+            <tr><td><span class="pill draft">drafted</span></td><td>Full artifact set authored (architecture, runbook, validation, rollback, both YAMLs).</td><td>All artifacts internally reviewed and consistent.</td></tr>
+            <tr><td><span class="pill pilot">piloted</span></td><td>Delivered with at least one real customer; criteria proven; gaps fixed.</td><td>At least one signed acceptance report; lessons folded back in.</td></tr>
+            <tr><td><span class="pill available">productized</span></td><td>Stable, repeatable, priced, marketable; available for sale.</td><td>Maintained; eligible for continuous-compliance subscription.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Planned (no folder yet)</p>
+      <h2>The broader SMB catalog roadmap.</h2>
+      <p>Recognized future blueprints. No folders, no artifacts exist until explicitly created — do not assume they are deliverable today.</p>
+      <div class="grid cols-3 mt-2">
+        <div class="card"><h3>Windows Server Modernization</h3><p class="muted mb-0">Server / OS · P1</p></div>
+        <div class="card"><h3>Proxmox Migration / Deployment</h3><p class="muted mb-0">Virtualization · P1</p></div>
+        <div class="card"><h3>Hyper-V Design / Deployment</h3><p class="muted mb-0">Virtualization · P2</p></div>
+        <div class="card"><h3>Network Segmentation / VLAN</h3><p class="muted mb-0">Network · P1</p></div>
+        <div class="card"><h3>Firewall Redesign</h3><p class="muted mb-0">Network / security · P2</p></div>
+        <div class="card"><h3>VPN Infrastructure</h3><p class="muted mb-0">Remote access · P2</p></div>
+        <div class="card"><h3>PKI Deployment</h3><p class="muted mb-0">Security / identity · P2</p></div>
+        <div class="card"><h3>Certificate Lifecycle Management</h3><p class="muted mb-0">Security / identity · P3</p></div>
+        <div class="card"><h3>Identity Management</h3><p class="muted mb-0">Identity · P2</p></div>
+        <div class="card"><h3>NAS Modernization</h3><p class="muted mb-0">Storage · P3</p></div>
+        <div class="card"><h3>Backup Strategy / Redesign</h3><p class="muted mb-0">Backup / DR · P1</p></div>
+        <div class="card"><h3>Disaster Recovery Program</h3><p class="muted mb-0">Backup / DR · P1</p></div>
+      </div>
+      <p class="mt-2"><a class="btn ghost" href="/#contact">Register interest for a planned blueprint</a></p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <p class="eyebrow">The blueprint flywheel</p>
+      <h2>The library is a compounding asset, not a fixed catalog.</h2>
+      <p>Every completed customer project becomes a reusable blueprint. The first delivery of a given project type is bespoke; each subsequent one reuses architecture, runbooks, validation scripts, and acceptance criteria already proven in the field.</p>
+      <pre style="background:#0f172a;color:#e2e8f0;padding:18px;border-radius:12px;overflow:auto;font-size:.9rem;"><code>Customer project  ->  Harvest into blueprint  ->  Reuse on next customer
+       ^                                                     |
+       +-----------------------------------------------------+</code></pre>
+      <p>
+        This is the <strong>strategic moat</strong>. The IP is no longer consulting hours —
+        the IP is the <strong>delivery framework itself</strong>. Architecture patterns,
+        deployment templates, validation scripts, runbooks, compliance checks,
+        documentation templates, AI prompts, and troubleshooting knowledge all
+        accumulate in the repository. Delivery becomes faster, more consistent, and
+        increasingly automated while expert quality is maintained. Competitors selling
+        engineering hours cannot compound this way.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Boundaries that apply to every blueprint</p>
+      <ul class="checklist">
+        <li>We never guarantee business outcomes; we guarantee that defined acceptance criteria are validated.</li>
+        <li>We avoid direct production access; if required, it must be contractually scoped.</li>
+        <li>Every blueprint defines assumptions, exclusions, customer responsibilities, acceptance criteria, and liability boundaries.</li>
+      </ul>
+      <p class="mt-2"><a href="https://github.com/buberlo/guided-it-delivery/tree/main/blueprints">Browse the blueprint folders in the repository →</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Guided IT Delivery</h4>
+        <p style="max-width:34ch;">Architecture &amp; Delivery Assurance. Enterprise-grade IT for small businesses — without enterprise-grade consulting costs.</p>
+        <p><a href="https://github.com/buberlo/guided-it-delivery">View the repository on GitHub →</a></p>
+      </div>
+      <div>
+        <h4>Blueprints</h4>
+        <ul>
+          <li><a href="/services/kubernetes-landing-zone/">Kubernetes Landing Zone</a></li>
+          <li><a href="/services/kubernetes-for-smb/">Kubernetes for SMB</a></li>
+          <li><a href="/services/active-directory-modernization/">AD Modernization</a></li>
+          <li><a href="/services/microsoft-365-migration/">Microsoft 365 Migration</a></li>
+          <li><a href="/services/vmware-migration/">VMware Migration</a></li>
+          <li><a href="/services/">Browse all →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Method</h4>
+        <ul>
+          <li><a href="/#how-it-works">How it works (Phase 0–5)</a></li>
+          <li><a href="/#proof">Proof</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a class="impressum-link" href="/legal/impressum/">Impressum</a></li>
+          <li><a href="/legal/privacy/">Privacy Policy</a></li>
+          <li><a href="/legal/terms/">Terms</a></li>
+          <li><a href="/legal/disclaimer/">Disclaimer</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Guided IT Delivery. Legal entity — pending. All blueprints and templates are published under the repository <a href="https://github.com/buberlo/guided-it-delivery/blob/main/LICENSE.md">LICENSE</a>.</span>
+      <span><a class="impressum-link" href="/legal/impressum/">Impressum</a> · Remote delivery: DE · EU · UK · US · worldwide</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/main.js" defer></script>
+</body>
+</html>
